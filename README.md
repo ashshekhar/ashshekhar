@@ -31,4 +31,4 @@ Python, TypeScript, SQL, Java, React, Astro, PostgreSQL, dbt, AWS and Playwright
 
 Off the clock, it's badminton and coffee.
 
-[LinkedIn](https://www.linkedin.com/in/shashwatshekhar169/) &nbsp;&nbsp; [LeetCode](https://leetcode.com/ashshekhar/)
+[LinkedIn](https://www.linkedin.com/in/ashshekhar/) &nbsp;&nbsp; [LeetCode](https://leetcode.com/ashshekhar/)
