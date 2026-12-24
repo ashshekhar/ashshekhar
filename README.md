@@ -7,37 +7,28 @@
 
 ## Give me the messy problem.
 
-Hi, I'm Shashwat, an SDE II at Amazon. After hours I go looking for people whose work runs on paper, spreadsheets and systems that don't talk to each other. I learn how their day really goes, then I build what's missing.
+Hi, I'm Shashwat, an SDE II at Amazon. My favourite problems are the ones nobody has quite sorted out: a spreadsheet only one person understands, two systems that refuse to talk, a job that still runs on paper. I learn how the work really gets done, then I build what's missing.
 
-### What that has looked like lately
+### Things I've built
 
-- **A hospital website that can't bluff.** 134 pages, two languages, eleven checks on every build. If a claim has no source, it doesn't ship.
-- **Sales and accounting, finally on speaking terms.** One dashboard for a vehicle dealership, fed by two systems that had never met. I logged more than 80 ways the data could fool us along the way.
-- **A reader for group chats nobody has time to read.** It pulls out what happened, who promised what and what still needs an answer. More than 1,600 tests keep it honest.
-- **A fitness coach that asks how I slept first.** It weighs my sleep, recovery and past workouts before it picks today's.
-- **A study app that won't let me skip the boring chapter.** Leave one line of the syllabus out and the build fails.
+- **A hospital website that can't bluff.** Patients can read it in two languages, and a claim without a source never goes live.
+- **Sales and accounting, finally on speaking terms.** A dealership's two systems now feed one dashboard, so what was sold sits next to what it earned. The hard part was learning where the numbers mislead.
+- **A reader for group chats nobody has time to read.** It tells you what happened, who promised what and what still needs an answer.
+- **A fitness coach that asks how I slept first.** Then it looks at my recovery and past workouts, and plans today around them.
+- **A study app with no missing chapters.** If any part of the syllabus isn't covered, it refuses to build.
 
-The code is private because the data is real. The stories aren't, so ask me about any of them.
+The repos are private, but I'm happy to walk you through any of them.
 
-### I run Claude Code like a small engineering team
+### How I work
 
-One agent plans. Another builds. A third is there to disagree, and it assumes the work is wrong until it sees proof.
+I learn the job before I touch the code, and I show people something real early. "It should work" doesn't count until I've watched it work.
 
-- **Claude and Codex share the work** over a bridge I built, and one checks the other.
-- **Anything I do twice becomes a skill.** I'm past a dozen.
-- **Hooks catch the shortcuts,** including mine.
-- **When the tool got in my way, I modded the tool.**
+Claude Code is my crew, but I still sign off. One agent builds, another tries to prove it wrong, and I settle the argument. I also built a bridge so Codex can join in, and when the tool got in my way, I wrote my own mods for it.
 
-### House rules
+### Tools I reach for
 
-1. Learn the job before writing the code.
-2. Put something real in front of people early.
-3. It isn't done until there's proof.
+Python, TypeScript, SQL, Java, React, Astro, PostgreSQL, dbt, AWS and Playwright.
 
-### In the toolbox
-
-Python, TypeScript, SQL, Java, React, Astro, PostgreSQL, dbt, AWS, Playwright.
-
-Off the clock: badminton, coffee, and one more idea I should probably write down.
+Off the clock, it's badminton and coffee.
 
 [LinkedIn](https://www.linkedin.com/in/shashwatshekhar169/) &nbsp;&nbsp; [LeetCode](https://leetcode.com/ashshekhar/)
