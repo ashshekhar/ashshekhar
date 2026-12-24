@@ -7,7 +7,7 @@
 
 ## Give me the messy problem.
 
-Hi, I'm Shashwat, an SDE II at Amazon. My favourite problems are the ones nobody has quite sorted out: a spreadsheet only one person understands, two systems that refuse to talk, a job that still runs on paper. I learn how the work really gets done, then I build what's missing.
+Hi, I'm Shashwat, an SDE II at <img src="assets/amazon.svg" width="22" height="22" align="absmiddle" alt=""> Amazon. My favourite problems are the ones nobody has quite sorted out: a spreadsheet only one person understands, two systems that refuse to talk, a job that still runs on paper. I learn how the work really gets done, then I build what's missing.
 
 ### Things I've built
 
@@ -23,7 +23,7 @@ The repos are private, but I'm happy to walk you through any of them.
 
 I learn the job before I touch the code, and I show people something real early. "It should work" doesn't count until I've watched it work.
 
-Claude Code is my crew, but I still sign off. One agent builds, another tries to prove it wrong, and I settle the argument. I also built a bridge so Codex can join in, and when the tool got in my way, I wrote my own mods for it.
+<img src="assets/claude.svg" width="22" height="22" align="absmiddle" alt=""> Claude Code is my crew, but I still sign off. One agent builds, another tries to prove it wrong, and I settle the argument. I also built a bridge so <img src="assets/openai.svg" width="22" height="22" align="absmiddle" alt=""> Codex can join in, and when the tool got in my way, I wrote my own mods for it.
 
 ### Tools I reach for
 
