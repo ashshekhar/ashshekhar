@@ -16,7 +16,6 @@ When not working, I can be found brainstorming on my next project, but mostly bi
 
 | Project | What it is | Built with |
 |---|---|---|
-| [apartment-hunt](https://github.com/ashshekhar/apartment-hunt) | Watches apartment listings and sends phone alerts | Python |
 | [spotify-clone](https://github.com/ashshekhar/spotify-clone) | Web player that looks like Spotify | React |
 | [forkify-app](https://github.com/ashshekhar/forkify-app) | Recipe search with a shopping list | JavaScript |
 | [flutter-expense-tracker](https://github.com/ashshekhar/flutter-expense-tracker) | Expense tracker with a weekly chart | Flutter |
