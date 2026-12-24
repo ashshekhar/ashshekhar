@@ -1,40 +1,43 @@
-# Hey there, I'm Shashwat 👋
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header-phone.svg">
+    <img src="assets/header.svg" width="100%" alt="Shashwat Shekhar, software engineer. A drawing of a person working on a laptop at a desk by a window at night, with a coffee and a badminton racket nearby.">
+  </picture>
+</p>
 
-<img align="right" alt="" src="https://media.giphy.com/media/FPbnShq1h1IS5FQyPD/giphy.gif" width="30%">
+## Give me the messy problem.
 
-Passionate about programming and software engineering, I am always looking to undertake real-world problems and solve them through the power of technology!
+Hi, I'm Shashwat, an SDE II at Amazon. After hours I go looking for people whose work runs on paper, spreadsheets and systems that don't talk to each other. I learn how their day really goes, then I build what's missing.
 
-I am a May 2022 graduate from [The Pennsylvania State University](https://www.psu.edu/) with a Bachelor's in Computer Science.
+### What that has looked like lately
 
-When not working, I can be found brainstorming on my next project, but mostly binge-watching Netflix, playing badminton, or just sipping on some coffee ☕️
+- **A hospital website that can't bluff.** 134 pages, two languages, eleven checks on every build. If a claim has no source, it doesn't ship.
+- **Sales and accounting, finally on speaking terms.** One dashboard for a vehicle dealership, fed by two systems that had never met. I logged more than 80 ways the data could fool us along the way.
+- **A reader for group chats nobody has time to read.** It pulls out what happened, who promised what and what still needs an answer. More than 1,600 tests keep it honest.
+- **A fitness coach that asks how I slept first.** It weighs my sleep, recovery and past workouts before it picks today's.
+- **A study app that won't let me skip the boring chapter.** Leave one line of the syllabus out and the build fails.
 
-**Find me on** [LinkedIn](https://www.linkedin.com/in/shashwatshekhar169/) and [LeetCode](https://leetcode.com/ashshekhar/)
+The code is private because the data is real. The stories aren't, so ask me about any of them.
 
-<br clear="right">
+### I run Claude Code like a small engineering team
 
-## Projects
+One agent plans. Another builds. A third is there to disagree, and it assumes the work is wrong until it sees proof.
 
-| Project | What it is | Built with |
-|---|---|---|
-| [spotify-clone](https://github.com/ashshekhar/spotify-clone) | Web player that looks like Spotify | React |
-| [forkify-app](https://github.com/ashshekhar/forkify-app) | Recipe search with a shopping list | JavaScript |
-| [flutter-expense-tracker](https://github.com/ashshekhar/flutter-expense-tracker) | Expense tracker with a weekly chart | Flutter |
-| [leetcode-problems-solutions](https://github.com/ashshekhar/leetcode-problems-solutions) | Solutions to more than 360 problems | Python |
+- **Claude and Codex share the work** over a bridge I built, and one checks the other.
+- **Anything I do twice becomes a skill.** I'm past a dozen.
+- **Hooks catch the shortcuts,** including mine.
+- **When the tool got in my way, I modded the tool.**
 
-## Languages and tools
+### House rules
 
-<img height="40" alt="Python" title="Python" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png">
-<img height="40" alt="C" title="C" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/c/c.png">
-<img height="40" alt="Java" title="Java" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png">
-<img height="40" alt="JavaScript" title="JavaScript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png">
-<img height="40" alt="HTML" title="HTML" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png">
-<img height="40" alt="CSS" title="CSS" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png">
-<img height="40" alt="React" title="React" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png">
-<img height="40" alt="Flutter" title="Flutter" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png">
-<img height="40" alt="MongoDB" title="MongoDB" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png">
-<img height="40" alt="MySQL" title="MySQL" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png">
-<img height="40" alt="PHP" title="PHP" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png">
-<img height="40" alt="Firebase" title="Firebase" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png">
-<img height="40" alt="Linux" title="Linux" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png">
-<img height="40" alt="Git" title="Git" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png">
-<img height="40" alt="AWS" title="AWS" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png">
+1. Learn the job before writing the code.
+2. Put something real in front of people early.
+3. It isn't done until there's proof.
+
+### In the toolbox
+
+Python, TypeScript, SQL, Java, React, Astro, PostgreSQL, dbt, AWS, Playwright.
+
+Off the clock: badminton, coffee, and one more idea I should probably write down.
+
+[LinkedIn](https://www.linkedin.com/in/shashwatshekhar169/) &nbsp;&nbsp; [LeetCode](https://leetcode.com/ashshekhar/)
